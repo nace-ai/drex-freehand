@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "drex-freehand"
+version = "0.1.0"
+description = "Freehand skill: calibrated decisions (noul, choice, score) from Drex, run through Freehand's bash tool."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "Nace.AI" }]
+dependencies = []
+keywords = ["freehand", "agent-skills", "drex", "nace", "decision"]
+classifiers = [
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Repository = "https://github.com/nace-ai/drex-freehand"
+
+[project.scripts]
+drex-freehand = "drex_freehand.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/drex_freehand"]
