@@ -1,6 +1,6 @@
 <a href="https://nace.ai"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-dark.gif">
-  <img src="docs/assets/hero-light.gif" alt="Drex for Freehand, by Nace.AI: decisions your agent can branch on. Animated: the user tells Freehand checkout has been down since a deploy. The model runs the skill's drex_decide.py through bash with the ticket as state and two questions, and Drex answers in 187 ms: urgent, yes at 0.996; owner, web at 0.651, which the model reports as a lean, not a firm call. Each answer is a bar per option. The session is scripted; Drex's numbers are a real drex-max-v2 response.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nace-ai/drex-freehand/main/docs/assets/hero-dark.gif">
+  <img src="https://raw.githubusercontent.com/nace-ai/drex-freehand/main/docs/assets/hero-light.gif" alt="Drex for Freehand, by Nace.AI: decisions your agent can branch on. Animated: the user tells Freehand checkout has been down since a deploy. The model runs the skill's drex_decide.py through bash with the ticket as state and two questions, and Drex answers in 187 ms: urgent, yes at 0.996; owner, web at 0.651, which the model reports as a lean, not a firm call. Each answer is a bar per option. The session is scripted; Drex's numbers are a real drex-max-v2 response.">
 </picture></a>
 
 [![Discord: nace-ai](https://img.shields.io/badge/-nace--ai-0c9c78?labelColor=12120f&style=flat-square&logo=discord&logoColor=white)](https://discord.com/invite/nace-ai)
@@ -82,6 +82,9 @@ its own channel.
 ```bash
 python3 -m unittest discover -s tests -v      # with src/ importable: PYTHONPATH=src
 ```
+
+To release, bump `version` in `pyproject.toml` and `CLIENT` in `drex_decide.py` (a test checks they match), then
+publish a GitHub release tagged `v<version>`: `.github/workflows/publish.yml` uploads it to PyPI.
 
 ## Support
 
