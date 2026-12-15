@@ -26,3 +26,6 @@ drex-freehand = "drex_freehand.cli:main"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/drex_freehand"]
+
+[tool.hatch.build.targets.sdist]
+exclude = ["docs/assets"]  # the README hero GIFs; PyPI shows them from GitHub
